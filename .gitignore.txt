@@ -1,0 +1,10 @@
+.import/
+.export/
+*.import
+*.exe
+*.zip
+*.tmp
+*.log
+*.obj
+*.scn~
+*.import~

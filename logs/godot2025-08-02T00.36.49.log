@@ -1,0 +1,454 @@
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 560.94 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 4070 SUPER
+
+Flipping card:1ofspades → face_up:true
+Flipping card:2ofspades → face_up:true
+Flipping card:3ofspades → face_up:true
+Flipping card:4ofspades → face_up:true
+Flipping card:5ofspades → face_up:true
+Flipping card:6ofspades → face_up:true
+Flipping card:7ofspades → face_up:true
+Flipping card:8ofspades → face_up:true
+Flipping card:9ofspades → face_up:true
+Flipping card:10ofspades → face_up:true
+Flipping card:11ofspades → face_up:true
+Flipping card:12ofspades → face_up:true
+Flipping card:13ofspades → face_up:true
+Flipping card:1ofhearts → face_up:true
+Flipping card:2ofhearts → face_up:true
+Flipping card:3ofhearts → face_up:true
+Flipping card:4ofhearts → face_up:true
+Flipping card:5ofhearts → face_up:true
+Flipping card:6ofhearts → face_up:true
+Flipping card:7ofhearts → face_up:true
+Flipping card:8ofhearts → face_up:true
+Flipping card:9ofhearts → face_up:true
+Flipping card:10ofhearts → face_up:true
+Flipping card:11ofhearts → face_up:true
+Flipping card:12ofhearts → face_up:true
+Flipping card:13ofhearts → face_up:true
+Flipping card:1ofdiamonds → face_up:true
+Flipping card:2ofdiamonds → face_up:true
+Flipping card:3ofdiamonds → face_up:true
+Flipping card:4ofdiamonds → face_up:true
+Flipping card:5ofdiamonds → face_up:true
+Flipping card:6ofdiamonds → face_up:true
+Flipping card:7ofdiamonds → face_up:true
+Flipping card:8ofdiamonds → face_up:true
+Flipping card:9ofdiamonds → face_up:true
+Flipping card:10ofdiamonds → face_up:true
+Flipping card:11ofdiamonds → face_up:true
+Flipping card:12ofdiamonds → face_up:true
+Flipping card:13ofdiamonds → face_up:true
+Flipping card:1ofclubs → face_up:true
+Flipping card:2ofclubs → face_up:true
+Flipping card:3ofclubs → face_up:true
+Flipping card:4ofclubs → face_up:true
+Flipping card:5ofclubs → face_up:true
+Flipping card:6ofclubs → face_up:true
+Flipping card:7ofclubs → face_up:true
+Flipping card:8ofclubs → face_up:true
+Flipping card:9ofclubs → face_up:true
+Flipping card:10ofclubs → face_up:true
+Flipping card:11ofclubs → face_up:true
+Flipping card:12ofclubs → face_up:true
+Flipping card:13ofclubs → face_up:true
+Deck size before dealing:52
+Flipping card:7ofspades → face_up:true
+Pile1 card 0: 7 of spades at y=0.0
+Flipping card:9ofhearts → face_up:false
+Pile2 card 0: 9 of hearts at y=0.0
+Flipping card:8ofspades → face_up:true
+Pile2 card 1: 8 of spades at y=12.0
+Flipping card:5ofdiamonds → face_up:false
+Pile3 card 0: 5 of diamonds at y=0.0
+Flipping card:10ofhearts → face_up:false
+Pile3 card 1: 10 of hearts at y=12.0
+Flipping card:8ofdiamonds → face_up:true
+Pile3 card 2: 8 of diamonds at y=24.0
+Flipping card:1ofclubs → face_up:false
+Pile4 card 0: 1 of clubs at y=0.0
+Flipping card:13ofclubs → face_up:false
+Pile4 card 1: 13 of clubs at y=12.0
+Flipping card:1ofhearts → face_up:false
+Pile4 card 2: 1 of hearts at y=24.0
+Flipping card:13ofdiamonds → face_up:true
+Pile4 card 3: 13 of diamonds at y=36.0
+Flipping card:11ofdiamonds → face_up:false
+Pile5 card 0: 11 of diamonds at y=0.0
+Flipping card:13ofhearts → face_up:false
+Pile5 card 1: 13 of hearts at y=12.0
+Flipping card:7ofhearts → face_up:false
+Pile5 card 2: 7 of hearts at y=24.0
+Flipping card:4ofhearts → face_up:false
+Pile5 card 3: 4 of hearts at y=36.0
+Flipping card:13ofspades → face_up:true
+Pile5 card 4: 13 of spades at y=48.0
+Flipping card:3ofspades → face_up:false
+Pile6 card 0: 3 of spades at y=0.0
+Flipping card:1ofdiamonds → face_up:false
+Pile6 card 1: 1 of diamonds at y=12.0
+Flipping card:2ofdiamonds → face_up:false
+Pile6 card 2: 2 of diamonds at y=24.0
+Flipping card:11ofspades → face_up:false
+Pile6 card 3: 11 of spades at y=36.0
+Flipping card:4ofdiamonds → face_up:false
+Pile6 card 4: 4 of diamonds at y=48.0
+Flipping card:4ofclubs → face_up:true
+Pile6 card 5: 4 of clubs at y=60.0
+Flipping card:10ofspades → face_up:false
+Pile7 card 0: 10 of spades at y=0.0
+Flipping card:2ofhearts → face_up:false
+Pile7 card 1: 2 of hearts at y=12.0
+Flipping card:5ofhearts → face_up:false
+Pile7 card 2: 5 of hearts at y=24.0
+Flipping card:9ofdiamonds → face_up:false
+Pile7 card 3: 9 of diamonds at y=36.0
+Flipping card:2ofclubs → face_up:false
+Pile7 card 4: 2 of clubs at y=48.0
+Flipping card:3ofhearts → face_up:false
+Pile7 card 5: 3 of hearts at y=60.0
+Flipping card:9ofspades → face_up:true
+Pile7 card 6: 9 of spades at y=72.0
+🔍 Trying to drop on pile:Pile1
+    my_rect: [P: (335.0, 283.4), S: (100.0, 145.2)]
+    top_card: 7spades
+    top_card rect: [P: (335.0, 283.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile2
+    my_rect: [P: (335.0, 283.4), S: (100.0, 145.2)]
+    top_card: 8spades
+    top_card rect: [P: (200.0, 239.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile3
+    my_rect: [P: (335.0, 283.4), S: (100.0, 145.2)]
+    top_card: 8diamonds
+    top_card rect: [P: (350.0, 251.4), S: (100.0, 145.2)]
+✅ Valid drop on8ofdiamonds
+Moved card:7ofspadesfromPile1toPile3
+Flipping card:0of → face_up:true
+🔍 Trying to drop on pile:Pile1
+    my_rect: [P: (968.0, 328.4), S: (100.0, 145.2)]
+    top_card: 0
+    top_card rect: [P: (50.0, 227.5), S: (100.0, 145.0)]
+🔍 Trying to drop on pile:Pile2
+    my_rect: [P: (968.0, 328.4), S: (100.0, 145.2)]
+    top_card: 8spades
+    top_card rect: [P: (200.0, 239.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile3
+    my_rect: [P: (968.0, 328.4), S: (100.0, 145.2)]
+    top_card: 7spades
+    top_card rect: [P: (962.0, 490.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile4
+    my_rect: [P: (968.0, 328.4), S: (100.0, 145.2)]
+    top_card: 13diamonds
+    top_card rect: [P: (500.0, 263.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile5
+    my_rect: [P: (968.0, 328.4), S: (100.0, 145.2)]
+    top_card: 13spades
+    top_card rect: [P: (650.0, 275.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile6
+    my_rect: [P: (968.0, 328.4), S: (100.0, 145.2)]
+    top_card: 4clubs
+    top_card rect: [P: (800.0, 287.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile7
+    my_rect: [P: (968.0, 328.4), S: (100.0, 145.2)]
+    top_card: 9spades
+    top_card rect: [P: (950.0, 299.4), S: (100.0, 145.2)]
+✅ Valid drop on9ofspades
+Moved card:8ofdiamondsfromPile3toPile7
+🔍 Trying to drop on pile:Pile1
+    my_rect: [P: (949.0, 372.4), S: (100.0, 145.2)]
+    top_card: 0
+    top_card rect: [P: (50.0, 227.5), S: (100.0, 145.0)]
+🔍 Trying to drop on pile:Pile2
+    my_rect: [P: (949.0, 372.4), S: (100.0, 145.2)]
+    top_card: 8spades
+    top_card rect: [P: (200.0, 239.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile3
+    my_rect: [P: (949.0, 372.4), S: (100.0, 145.2)]
+    top_card: 7spades
+    top_card rect: [P: (949.0, 372.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile4
+    my_rect: [P: (949.0, 372.4), S: (100.0, 145.2)]
+    top_card: 13diamonds
+    top_card rect: [P: (500.0, 263.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile5
+    my_rect: [P: (949.0, 372.4), S: (100.0, 145.2)]
+    top_card: 13spades
+    top_card rect: [P: (650.0, 275.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile6
+    my_rect: [P: (949.0, 372.4), S: (100.0, 145.2)]
+    top_card: 4clubs
+    top_card rect: [P: (800.0, 287.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile7
+    my_rect: [P: (949.0, 372.4), S: (100.0, 145.2)]
+    top_card: 8diamonds
+    top_card rect: [P: (950.0, 335.4), S: (100.0, 145.2)]
+✅ Valid drop on8ofdiamonds
+Moved card:7ofspadesfromPile3toPile7
+Flipping card:10ofhearts → face_up:true
+🔍 Trying to drop on pile:Pile1
+    my_rect: [P: (353.0, 272.4), S: (100.0, 145.2)]
+    top_card: 0
+    top_card rect: [P: (50.0, 227.5), S: (100.0, 145.0)]
+🔍 Trying to drop on pile:Pile2
+    my_rect: [P: (353.0, 272.4), S: (100.0, 145.2)]
+    top_card: 8spades
+    top_card rect: [P: (200.0, 239.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile3
+    my_rect: [P: (353.0, 272.4), S: (100.0, 145.2)]
+    top_card: 10hearts
+    top_card rect: [P: (350.0, 239.4), S: (100.0, 145.2)]
+✅ Valid drop on10ofhearts
+Moved card:9ofspadesfromPile7toPile3
+🔍 Trying to drop on pile:Pile1
+    my_rect: [P: (358.0, 309.4), S: (100.0, 145.2)]
+    top_card: 0
+    top_card rect: [P: (50.0, 227.5), S: (100.0, 145.0)]
+🔍 Trying to drop on pile:Pile2
+    my_rect: [P: (358.0, 309.4), S: (100.0, 145.2)]
+    top_card: 8spades
+    top_card rect: [P: (200.0, 239.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile3
+    my_rect: [P: (358.0, 309.4), S: (100.0, 145.2)]
+    top_card: 9spades
+    top_card rect: [P: (377.0, 454.4), S: (100.0, 145.2)]
+✅ Valid drop on9ofspades
+Moved card:8ofdiamondsfromPile7toPile3
+🔍 Trying to drop on pile:Pile1
+    my_rect: [P: (358.0, 297.4), S: (100.0, 145.2)]
+    top_card: 0
+    top_card rect: [P: (50.0, 227.5), S: (100.0, 145.0)]
+🔍 Trying to drop on pile:Pile2
+    my_rect: [P: (358.0, 297.4), S: (100.0, 145.2)]
+    top_card: 8spades
+    top_card rect: [P: (200.0, 239.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile3
+    my_rect: [P: (358.0, 297.4), S: (100.0, 145.2)]
+    top_card: 8diamonds
+    top_card rect: [P: (350.0, 287.4), S: (100.0, 145.2)]
+✅ Valid drop on8ofdiamonds
+Moved card:7ofspadesfromPile7toPile3
+🔍 Trying to drop on pile:Pile1
+    my_rect: [P: (377.0, 454.4), S: (100.0, 145.2)]
+    top_card: 0
+    top_card rect: [P: (50.0, 227.5), S: (100.0, 145.0)]
+🔍 Trying to drop on pile:Pile2
+    my_rect: [P: (377.0, 454.4), S: (100.0, 145.2)]
+    top_card: 8spades
+    top_card rect: [P: (200.0, 239.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile3
+    my_rect: [P: (377.0, 454.4), S: (100.0, 145.2)]
+    top_card: 7spades
+    top_card rect: [P: (350.0, 299.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile4
+    my_rect: [P: (377.0, 454.4), S: (100.0, 145.2)]
+    top_card: 13diamonds
+    top_card rect: [P: (500.0, 263.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile5
+    my_rect: [P: (377.0, 454.4), S: (100.0, 145.2)]
+    top_card: 13spades
+    top_card rect: [P: (650.0, 275.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile6
+    my_rect: [P: (377.0, 454.4), S: (100.0, 145.2)]
+    top_card: 4clubs
+    top_card rect: [P: (800.0, 287.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile7
+    my_rect: [P: (377.0, 454.4), S: (100.0, 145.2)]
+❌ Invalid drop — returning card
+Flipping card:3ofhearts → face_up:true
+🔍 Trying to drop on pile:Pile1
+    my_rect: [P: (793.0, 313.4), S: (100.0, 145.2)]
+    top_card: 0
+    top_card rect: [P: (50.0, 227.5), S: (100.0, 145.0)]
+🔍 Trying to drop on pile:Pile2
+    my_rect: [P: (793.0, 313.4), S: (100.0, 145.2)]
+    top_card: 8spades
+    top_card rect: [P: (200.0, 239.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile3
+    my_rect: [P: (793.0, 313.4), S: (100.0, 145.2)]
+    top_card: 7spades
+    top_card rect: [P: (350.0, 299.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile4
+    my_rect: [P: (793.0, 313.4), S: (100.0, 145.2)]
+    top_card: 13diamonds
+    top_card rect: [P: (500.0, 263.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile5
+    my_rect: [P: (793.0, 313.4), S: (100.0, 145.2)]
+    top_card: 13spades
+    top_card rect: [P: (650.0, 275.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile6
+    my_rect: [P: (793.0, 313.4), S: (100.0, 145.2)]
+    top_card: 4clubs
+    top_card rect: [P: (800.0, 287.4), S: (100.0, 145.2)]
+✅ Valid drop on4ofclubs
+Moved card:3ofheartsfromPile7toPile6
+Flipping card:2ofclubs → face_up:true
+🔍 Trying to drop on pile:Pile1
+    my_rect: [P: (786.0, 325.4), S: (100.0, 145.2)]
+    top_card: 0
+    top_card rect: [P: (50.0, 227.5), S: (100.0, 145.0)]
+🔍 Trying to drop on pile:Pile2
+    my_rect: [P: (786.0, 325.4), S: (100.0, 145.2)]
+    top_card: 8spades
+    top_card rect: [P: (200.0, 239.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile3
+    my_rect: [P: (786.0, 325.4), S: (100.0, 145.2)]
+    top_card: 7spades
+    top_card rect: [P: (350.0, 299.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile4
+    my_rect: [P: (786.0, 325.4), S: (100.0, 145.2)]
+    top_card: 13diamonds
+    top_card rect: [P: (500.0, 263.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile5
+    my_rect: [P: (786.0, 325.4), S: (100.0, 145.2)]
+    top_card: 13spades
+    top_card rect: [P: (650.0, 275.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile6
+    my_rect: [P: (786.0, 325.4), S: (100.0, 145.2)]
+    top_card: 3hearts
+    top_card rect: [P: (800.0, 323.4), S: (100.0, 145.2)]
+✅ Valid drop on3ofhearts
+Moved card:2ofclubsfromPile7toPile6
+Flipping card:9ofdiamonds → face_up:true
+🔍 Trying to drop on pile:Pile1
+    my_rect: [P: (942.0, 283.4), S: (100.0, 145.2)]
+    top_card: 0
+    top_card rect: [P: (50.0, 227.5), S: (100.0, 145.0)]
+🔍 Trying to drop on pile:Pile2
+    my_rect: [P: (942.0, 283.4), S: (100.0, 145.2)]
+    top_card: 8spades
+    top_card rect: [P: (942.0, 283.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile3
+    my_rect: [P: (942.0, 283.4), S: (100.0, 145.2)]
+    top_card: 7spades
+    top_card rect: [P: (350.0, 299.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile4
+    my_rect: [P: (942.0, 283.4), S: (100.0, 145.2)]
+    top_card: 13diamonds
+    top_card rect: [P: (500.0, 263.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile5
+    my_rect: [P: (942.0, 283.4), S: (100.0, 145.2)]
+    top_card: 13spades
+    top_card rect: [P: (650.0, 275.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile6
+    my_rect: [P: (942.0, 283.4), S: (100.0, 145.2)]
+    top_card: 2clubs
+    top_card rect: [P: (800.0, 335.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile7
+    my_rect: [P: (942.0, 283.4), S: (100.0, 145.2)]
+    top_card: 9diamonds
+    top_card rect: [P: (950.0, 263.4), S: (100.0, 145.2)]
+✅ Valid drop on9ofdiamonds
+Moved card:8ofspadesfromPile2toPile7
+Flipping card:9ofhearts → face_up:true
+🔍 Trying to drop on pile:Pile1
+    my_rect: [P: (74.0, 207.4), S: (100.0, 145.2)]
+    top_card: 0
+    top_card rect: [P: (50.0, 227.5), S: (100.0, 145.0)]
+🔍 Trying to drop on pile:Pile2
+    my_rect: [P: (74.0, 207.4), S: (100.0, 145.2)]
+    top_card: 9hearts
+    top_card rect: [P: (200.0, 227.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile3
+    my_rect: [P: (74.0, 207.4), S: (100.0, 145.2)]
+    top_card: 7spades
+    top_card rect: [P: (350.0, 299.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile4
+    my_rect: [P: (74.0, 207.4), S: (100.0, 145.2)]
+    top_card: 13diamonds
+    top_card rect: [P: (74.0, 207.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile5
+    my_rect: [P: (74.0, 207.4), S: (100.0, 145.2)]
+    top_card: 13spades
+    top_card rect: [P: (650.0, 275.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile6
+    my_rect: [P: (74.0, 207.4), S: (100.0, 145.2)]
+    top_card: 2clubs
+    top_card rect: [P: (800.0, 335.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile7
+    my_rect: [P: (74.0, 207.4), S: (100.0, 145.2)]
+    top_card: 8spades
+    top_card rect: [P: (950.0, 299.4), S: (100.0, 145.2)]
+❌ Invalid drop — returning card
+🔍 Trying to drop on pile:Pile1
+    my_rect: [P: (41.0, 210.4), S: (100.0, 145.2)]
+    top_card: 0
+    top_card rect: [P: (50.0, 227.5), S: (100.0, 145.0)]
+🔍 Trying to drop on pile:Pile2
+    my_rect: [P: (41.0, 210.4), S: (100.0, 145.2)]
+    top_card: 9hearts
+    top_card rect: [P: (200.0, 227.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile3
+    my_rect: [P: (41.0, 210.4), S: (100.0, 145.2)]
+    top_card: 7spades
+    top_card rect: [P: (350.0, 299.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile4
+    my_rect: [P: (41.0, 210.4), S: (100.0, 145.2)]
+    top_card: 13diamonds
+    top_card rect: [P: (41.0, 210.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile5
+    my_rect: [P: (41.0, 210.4), S: (100.0, 145.2)]
+    top_card: 13spades
+    top_card rect: [P: (650.0, 275.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile6
+    my_rect: [P: (41.0, 210.4), S: (100.0, 145.2)]
+    top_card: 2clubs
+    top_card rect: [P: (800.0, 335.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile7
+    my_rect: [P: (41.0, 210.4), S: (100.0, 145.2)]
+    top_card: 8spades
+    top_card rect: [P: (950.0, 299.4), S: (100.0, 145.2)]
+❌ Invalid drop — returning card
+ERROR: 24 RID allocations of type 'P11GodotArea2D' were leaked at exit.
+ERROR: 1 RID allocations of type 'P12GodotShape2D' were leaked at exit.
+WARNING: 96 RIDs of type "CanvasItem" were leaked.
+   at: _free_rids (servers/rendering/renderer_canvas_cull.cpp:2679)
+ERROR: 24 RID allocations of type 'N5GLES37TextureE' were leaked at exit.
+ERROR: Texture with GL ID of 99: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 100: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 102: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 103: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 104: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 110: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 117: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 119: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 122: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 123: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 127: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 130: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 131: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 134: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 136: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 140: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 142: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 143: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 144: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 145: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 146: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 147: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 148: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)
+ERROR: Texture with GL ID of 149: leaked 1935100 bytes.
+   at: ~Utilities (drivers/gles3/storage/utilities.cpp:77)

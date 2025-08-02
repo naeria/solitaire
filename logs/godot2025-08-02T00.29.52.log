@@ -1,0 +1,133 @@
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 560.94 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 4070 SUPER
+
+Flipping card:1ofspades → face_up:true
+Flipping card:2ofspades → face_up:true
+Flipping card:3ofspades → face_up:true
+Flipping card:4ofspades → face_up:true
+Flipping card:5ofspades → face_up:true
+Flipping card:6ofspades → face_up:true
+Flipping card:7ofspades → face_up:true
+Flipping card:8ofspades → face_up:true
+Flipping card:9ofspades → face_up:true
+Flipping card:10ofspades → face_up:true
+Flipping card:11ofspades → face_up:true
+Flipping card:12ofspades → face_up:true
+Flipping card:13ofspades → face_up:true
+Flipping card:1ofhearts → face_up:true
+Flipping card:2ofhearts → face_up:true
+Flipping card:3ofhearts → face_up:true
+Flipping card:4ofhearts → face_up:true
+Flipping card:5ofhearts → face_up:true
+Flipping card:6ofhearts → face_up:true
+Flipping card:7ofhearts → face_up:true
+Flipping card:8ofhearts → face_up:true
+Flipping card:9ofhearts → face_up:true
+Flipping card:10ofhearts → face_up:true
+Flipping card:11ofhearts → face_up:true
+Flipping card:12ofhearts → face_up:true
+Flipping card:13ofhearts → face_up:true
+Flipping card:1ofdiamonds → face_up:true
+Flipping card:2ofdiamonds → face_up:true
+Flipping card:3ofdiamonds → face_up:true
+Flipping card:4ofdiamonds → face_up:true
+Flipping card:5ofdiamonds → face_up:true
+Flipping card:6ofdiamonds → face_up:true
+Flipping card:7ofdiamonds → face_up:true
+Flipping card:8ofdiamonds → face_up:true
+Flipping card:9ofdiamonds → face_up:true
+Flipping card:10ofdiamonds → face_up:true
+Flipping card:11ofdiamonds → face_up:true
+Flipping card:12ofdiamonds → face_up:true
+Flipping card:13ofdiamonds → face_up:true
+Flipping card:1ofclubs → face_up:true
+Flipping card:2ofclubs → face_up:true
+Flipping card:3ofclubs → face_up:true
+Flipping card:4ofclubs → face_up:true
+Flipping card:5ofclubs → face_up:true
+Flipping card:6ofclubs → face_up:true
+Flipping card:7ofclubs → face_up:true
+Flipping card:8ofclubs → face_up:true
+Flipping card:9ofclubs → face_up:true
+Flipping card:10ofclubs → face_up:true
+Flipping card:11ofclubs → face_up:true
+Flipping card:12ofclubs → face_up:true
+Flipping card:13ofclubs → face_up:true
+Deck size before dealing:52
+Flipping card:8ofclubs → face_up:true
+Pile1 card 0: 8 of clubs at y=0.0
+Flipping card:7ofclubs → face_up:false
+Pile2 card 0: 7 of clubs at y=0.0
+Flipping card:4ofclubs → face_up:true
+Pile2 card 1: 4 of clubs at y=12.0
+Flipping card:3ofhearts → face_up:false
+Pile3 card 0: 3 of hearts at y=0.0
+Flipping card:9ofhearts → face_up:false
+Pile3 card 1: 9 of hearts at y=12.0
+Flipping card:10ofdiamonds → face_up:true
+Pile3 card 2: 10 of diamonds at y=24.0
+Flipping card:2ofdiamonds → face_up:false
+Pile4 card 0: 2 of diamonds at y=0.0
+Flipping card:9ofspades → face_up:false
+Pile4 card 1: 9 of spades at y=12.0
+Flipping card:13ofclubs → face_up:false
+Pile4 card 2: 13 of clubs at y=24.0
+Flipping card:5ofspades → face_up:true
+Pile4 card 3: 5 of spades at y=36.0
+Flipping card:11ofhearts → face_up:false
+Pile5 card 0: 11 of hearts at y=0.0
+Flipping card:5ofdiamonds → face_up:false
+Pile5 card 1: 5 of diamonds at y=12.0
+Flipping card:8ofhearts → face_up:false
+Pile5 card 2: 8 of hearts at y=24.0
+Flipping card:6ofclubs → face_up:false
+Pile5 card 3: 6 of clubs at y=36.0
+Flipping card:4ofhearts → face_up:true
+Pile5 card 4: 4 of hearts at y=48.0
+Flipping card:8ofdiamonds → face_up:false
+Pile6 card 0: 8 of diamonds at y=0.0
+Flipping card:12ofhearts → face_up:false
+Pile6 card 1: 12 of hearts at y=12.0
+Flipping card:11ofdiamonds → face_up:false
+Pile6 card 2: 11 of diamonds at y=24.0
+Flipping card:1ofhearts → face_up:false
+Pile6 card 3: 1 of hearts at y=36.0
+Flipping card:7ofspades → face_up:false
+Pile6 card 4: 7 of spades at y=48.0
+Flipping card:12ofdiamonds → face_up:true
+Pile6 card 5: 12 of diamonds at y=60.0
+Flipping card:9ofclubs → face_up:false
+Pile7 card 0: 9 of clubs at y=0.0
+Flipping card:7ofhearts → face_up:false
+Pile7 card 1: 7 of hearts at y=12.0
+Flipping card:9ofdiamonds → face_up:false
+Pile7 card 2: 9 of diamonds at y=24.0
+Flipping card:3ofdiamonds → face_up:false
+Pile7 card 3: 3 of diamonds at y=36.0
+Flipping card:5ofhearts → face_up:false
+Pile7 card 4: 5 of hearts at y=48.0
+Flipping card:12ofclubs → face_up:false
+Pile7 card 5: 12 of clubs at y=60.0
+Flipping card:2ofhearts → face_up:true
+Pile7 card 6: 2 of hearts at y=72.0
+🔍 Trying to drop on pile:Pile1
+    my_rect: [P: (515.0, 269.4), S: (100.0, 145.2)]
+    top_card: 8clubs
+    top_card rect: [P: (50.0, 227.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile2
+    my_rect: [P: (515.0, 269.4), S: (100.0, 145.2)]
+    top_card: 4clubs
+    top_card rect: [P: (200.0, 239.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile3
+    my_rect: [P: (515.0, 269.4), S: (100.0, 145.2)]
+    top_card: 10diamonds
+    top_card rect: [P: (350.0, 251.4), S: (100.0, 145.2)]
+🔍 Trying to drop on pile:Pile4
+    my_rect: [P: (515.0, 269.4), S: (100.0, 145.2)]
+    top_card: 5spades
+    top_card rect: [P: (500.0, 263.4), S: (100.0, 145.2)]
+✅ Valid drop on5ofspades
+Moved card:4ofheartsfromPile5toPile4
+Flipping card:6ofclubs → face_up:true
+ERROR: 24 RID allocations of type 'P11GodotArea2D' were leaked at exit.
+ERROR: 1 RID allocations of type 'P12GodotShape2D' were leaked at exit.
